@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Name - Website</title>
+    <meta name="keywords" content="school, Nyeri, education, academy, Prestige Academy, admissions, academics, Kenya schools">
+    <meta name="author" content="Prestige Academy Nyeri">
+
+    <meta property="og:title" content="Prestige Academy Nyeri - Welcome!" />
+
+    <meta property="og:type" content="website" /> <meta property="og:image" content="https://placehold.co/1200x630/0056b3/ffffff?text=Prestige+Academy+Nyeri" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://www.schoolname.ac.ke/" /> <meta property="og:site_name" content="Prestige Academy Nyeri" />
+
+    <meta property="og:description" content="Discover Prestige Academy Nyeri, a leading educational institution in Nyeri, Kenya, committed to academic excellence and student growth. Learn about our programs and community." />
+
+    <meta property="og:locale" content="en_KE" /> <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="twitter:site" content="@YourSchoolTwitterHandle" /> <meta name="twitter:title" content="Prestige Academy Nyeri - Welcome!" />
+
+    <meta name="twitter:description" content="Discover Prestige Academy Nyeri, a leading educational institution in Nyeri, Kenya, committed to academic excellence and student growth." />
+
+    <meta name="twitter:image" content="https://placehold.co/1200x630/0056b3/ffffff?text=Prestige+Academy+Nyeri" /> <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/45fbaa9681.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-top">
+            <div class="container">
+                <div class="top-left-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@d.com">info@schoolname.ac.ke</a>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 School Lane, Nyeri, Kenya</span>
+                    </div>
+                </div>
+                <div class="top-right-actions">
+                    <a href="#login" class="action-link login-link">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <span>Login</span>
+                    </a>
+                    <a href="#contact" class="button button-primary contact-button">Contact Us</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-bottom">
+            <div class="container">
+                <div class="bottom-left">
+                    <a href="#" class="logo-area">
+                        <img src="./images/school.jpg" alt="School Logo" class="logo-img">
+                        <span class="school-name">Prestige Academy Nyeri</span>
+                    </a>
+                    <nav class="main-navigation">
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li class="has-dropdown">
+                                <a href="#academics">Academics <i class="fas fa-chevron-down dropdown-icon"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#curriculum">Curriculum</a></li>
+                                    <li><a href="#departments">Departments</a></li>
+                                    <li><a href="#library">Library</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#admissions">Admissions</a></li>
+                            <li class="has-dropdown">
+                                <a href="#student-life">Student Life <i class="fas fa-chevron-down dropdown-icon"></i></a>
+                                 <ul class="dropdown-menu">
+                                    <li><a href="#clubs">Clubs</a></li>
+                                    <li><a href="#sports">Sports</a></li>
+                                    <li><a href="#events">Events</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#news">News</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="bottom-right">
+                    <form action="/search" method="get" class="search-form">
+                        <input type="search" name="query" placeholder="Search..." aria-label="Search site">
+                        <button type="submit" aria-label="Submit search"><i class="fas fa-search"></i></button>
+                    </form>
+                </div>
+            </div>
+            <!-- MOBILE NAVIGATION  -->
+             <!-- Hamburger Icon -->
+              <div class="mb-nav-toggle" onclick="mbNavToggleSidebar()">
+                <i class="fas fa-bars"></i>
+              </div>
+
+              <!-- Mobile Sidebar Navigation -->
+              <div class="mb-nav-sidebar" id="mbNavSidebar">
+                <div class="mb-nav-header">
+                    <span class="mb-nav-close" onclick="mbNavToggleSidebar()">&times;</span>
+                    <a href="#" class="logo-area">
+                        <img src="./images/school.jpg" alt="School Logo" class="logo-img">
+                        <span class="school-name">Prestige Academy Nyeri</span>
+                    </a>
+                </div>
+                <nav class="mb-nav-menu">
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li class="mb-nav-has-dropdown">
+                            <a href="#academics" onclick="mbNavToggleDropdown(event)">Academics <i class="fas fa-chevron-down dropdown-icon"></i></a>
+                            <ul class="mb-nav-dropdown">
+                                <li><a href="#curriculum">Curriculum</a></li>
+                                <li><a href="#departments">Departments</a></li>
+                                <li><a href="#library">Library</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#admissions">Admissions</a></li>
+                        <li class="mb-nav-has-dropdown">
+                            <a href="#student-life" onclick="mbNavToggleDropdown(event)">Student Life <i class="fas fa-chevron-down dropdown-icon"></i></a>
+                            <ul class="mb-nav-dropdown">
+                                <li><a href="#clubs">Clubs</a></li>
+                                <li><a href="#sports">Sports</a></li>
+                                <li><a href="#events">Events</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#news">News</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                    <form action="/search" method="get" class="mb-nav-search">
+                        <input type="search" name="query" placeholder="Search..." aria-label="Search site">
+                        <button type="submit" aria-label="Submit search"><i class="fas fa-search"></i></button>
+                    </form>
+                </nav>
+              </div>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-background">
+              <img src="./images/school.jpg" alt="School Campus">
+            </div>
+            <div class="hero-content">
+              <h1 class="school-name">Nyeri High School</h1>
+              <p class="tagline">Inspiring Minds, Shaping Futures.</p>
+              <p class="hero-text">
+                Welcome to Nyeri High School, a place where academic excellence meets holistic development. We are committed to nurturing young talents and empowering them to become future leaders.
+              </p>
+              <a href="#" class="call-to-action">Explore Our Programs</a>
+            </div>
+            <div class="banner">
+              <div class="banner-item">
+                <span class="icon"><i class="fas fa-graduation-cap"></i></span>
+                <div class="text-content">
+                  <h3 class="banner-title">Academics</h3>
+                  <p class="banner-text">Discover our wide range of challenging and rewarding academic programs.</p>
+                </div>
+                <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+              </div>
+              <div class="banner-item">
+                <span class="icon"><i class="fas fa-users"></i></span>
+                <div class="text-content">
+                  <h3 class="banner-title">Community</h3>
+                  <p class="banner-text">Join our vibrant and supportive community of students, teachers, and alumni.</p>
+                </div>
+                <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+              </div>
+              <div class="banner-item">
+                <span class="icon"><i class="fas fa-pencil-ruler"></i></span>
+                <div class="text-content">
+                  <h3 class="banner-title">Extracurricular</h3>
+                  <p class="banner-text">Explore our diverse extracurricular activities that cater to various interests.</p>
+                </div>
+                <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </section>
+
+          <section class="about-us">
+            <div class="image-grid-container">
+              <img src="./images/school.jpg" alt="About Us - Large" class="grid-image large-image">
+              <img src="./images/school.jpg" alt="About Us - Medium" class="grid-image medium-image">
+              <img src="./images/school.jpg" alt="About Us - Small" class="grid-image small-image">
+            </div>
+            <div class="content">
+              <h5 class="section-subtitle">About Our School</h5>
+              <h2 class="section-title">A Legacy of Excellence and Innovation</h2>
+              <p class="about-text">
+                Founded on the principles of dedication and growth, [School Name] has been a cornerstone of the Nyeri community for [Number] years. We are committed to providing a nurturing and challenging environment where students can thrive academically, socially, and personally.
+              </p>
+              <ul class="advantages-list">
+                <li>Personalized Learning Approaches</li>
+                <li>Experienced and Passionate Faculty</li>
+                <li>State-of-the-Art Facilities</li>
+                <li>A Rich Extracurricular Program</li>
+                <li>Strong Community Partnerships</li>
+              </ul>
+              <a href="#" class="learn-more-button">Discover More</a>
+            </div>
+          </section>
+
+
+          <section class="stats-section">
+            <div class="stats-container">
+              <div class="stat-item">
+                <span class="stat-icon"><i class="fas fa-calendar-alt"></i></span>
+                <div class="stat-number">50+</div>
+                <div class="stat-text">Years of Excellence</div>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-icon"><i class="fas fa-user-graduate"></i></span>
+                <div class="stat-number">10,000+</div>
+                <div class="stat-text">Successful Graduates</div>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-icon"><i class="fas fa-award"></i></span>
+                <div class="stat-number">200+</div>
+                <div class="stat-text">Awards & Recognition</div>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></span>
+                <div class="stat-number">150+</div>
+                <div class="stat-text">Dedicated Faculty</div>
+              </div>
+            </div>
+          </section>
+
+    </main>
+    <footer class="site-foo">
+        <div class="site-footer">
+            <div class="footer-column">
+                <h3 class="school-name">Nyeri High School</h3>
+                <p class="footer-about-text">
+                  A beacon of knowledge and growth in Nyeri County, committed to fostering well-rounded individuals and future leaders.
+                </p>
+                <div class="social-links">
+                  <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                  <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                  <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                  <a href="#" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+              </div>
+            
+              <div class="footer-column">
+                <h4 class="footer-title">Extra Links</h4>
+                <ul class="footer-links">
+                  <li><a href="#">Admissions</a></li>
+                  <li><a href="#">Academics</a></li>
+                  <li><a href="#">Our Programs</a></li>
+                  <li><a href="#">News & Events</a></li>
+                  <li><a href="#">Alumni</a></li>
+                </ul>
+              </div>
+            
+              <div class="footer-column contact-info">
+                <h4 class="footer-title">Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> P.O. Box 123-456, Nyeri, Kenya</p>
+                <p><i class="fas fa-phone"></i> +254 700 000 000</p>
+                <p><i class="fas fa-envelope"></i> info@nyerihigh.ac.ke</p>
+              </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Nyeri High School. All rights reserved.
+          </div>
+      </footer>
+
+</body>
+<script src="./script.js"></script>
+</html>
